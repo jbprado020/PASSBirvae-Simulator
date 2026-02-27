@@ -1,5 +1,7 @@
 # passRVAE vs passBiRVAE — Educational Comparison
 
+Collaborated with: Brylle Garcia (brylle18)
+
 An interactive PyQt6 application demonstrating and comparing two password-based Variational Autoencoder (VAE) architectures:
 - **passRVAE**: Unidirectional GRU encoding
 - **passBiRVAE**: Bidirectional GRU encoding
@@ -212,3 +214,4 @@ If you use this comparison tool in research or teaching, please cite the origina
 ---
 
 **Questions?** Check the built-in glossary (❓ icons) or review the docstrings in each module.
+
